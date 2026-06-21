@@ -1,0 +1,13 @@
+name: "Autonomous PR Reviewer"
+description: "Dynamically writes and runs tests for your PRs, proposing fixes for failing tests."
+author: "AI"
+inputs:
+  github_token:
+    description: "GitHub Token for posting comments"
+    required: true
+  gemini_api_key:
+    description: "Gemini API Key"
+    required: true
+runs:
+  using: "node20"
+  main: "dist/index.js"
